@@ -1,6 +1,6 @@
-# Near-Term Suicidality Risk Encoded in the Temporal Dynamics of the Death IAT
+# Predicting Active Suicidality from Temporal Dynamics of Implicit Life–Death Associations
 
-[![Paper](https://img.shields.io/badge/Paper-PDF-success)](docs/near_term_suicidality_temporal_dynamics_paper.pdf)
+[![Preprint](https://img.shields.io/badge/medRxiv-2026-b31b1b)](https://www.medrxiv.org/content/10.64898/2026.09.09.26362642.full.pdf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![MATLAB](https://img.shields.io/badge/MATLAB-R2018b%2B-orange)](https://www.mathworks.com/help/matlab/index.html)
 [![Figures](https://img.shields.io/badge/Figures-SVG-informational)](figures/)
@@ -161,14 +161,11 @@ The bilinear model achieves the best performance, reaching **AUC ≈ 0.80**, dem
 ├── external/
 │   └── COMPASS state-space toolbox dependency
 │
-├── supplementary/
-│   └── Supplementary Informantaions Analysis 
+├── supplementary_analysis/
+│   └── Supplementary analyses (Figures S1–S8)
 │
 figures/
-│   └── Publication figures (SVG format)
-│
-docs/
-│   └── Manuscript and supplementary materials
+    └── Publication figures (SVG format)
 </code></pre>
 
 <hr/>
@@ -177,7 +174,7 @@ docs/
 <h2 id="reproducibility">Reproducibility</h2>
 
 <p>
-All analyses and figures reported in the paper can be reproduced directly from the code in this repository.
+This repository contains the code behind every analysis and figure in the paper. The participant data were collected under IRB approval and are not public, so the scripts run once the processed data files listed in the Figures README are available.
 The scripts below generate the main results presented in the manuscript. Detailed descriptions of how each figure is generated can be found in the
 <a href="figures/README.md"><strong>Figures README</strong></a>.
 </p>
@@ -245,18 +242,27 @@ Statistics and Machine Learning Toolbox
 
 ### Optional:
 
-COMPASS State-Space Toolbox (included in External/)
+COMPASS State-Space Toolbox (included in `src/external/`), used for state-space preprocessing of reaction times. COMPASS is third-party software: Yousefi A. et al., "COMPASS: An Open-Source, General-Purpose Software Toolkit for Computational Psychiatry," *Frontiers in Neuroscience*, 2019. [doi:10.3389/fnins.2018.00957](https://doi.org/10.3389/fnins.2018.00957)
 
 # Citation
 
 If you use this code or analysis pipeline in your research, please cite:
 
-Rajaii, P. et al.
-Near-Term Suicidality Risk Encoded in the Temporal Dynamics of the Death IAT.
-PNAS (under review).
+```bibtex
+@article{rajaei2026suicidality,
+  title   = {Predicting Active Suicidality from Temporal Dynamics of Implicit Life--Death Associations},
+  author  = {Rajaei, Pedram and McInnes, Aaron N. and Garcia II, Benito M. and Yadav, Shreya and Brown, Blair and Freedman, Miriam and Balint, Sophia M. and Goodman Keiser, Melanie D. and Tavasoli, Shahabedin and Bronstein, Michael V. and Widge, Alik S. and Yousefi, Ali},
+  journal = {medRxiv},
+  year    = {2026},
+  doi     = {10.64898/2026.09.09.26362642},
+  note    = {In revision at npj Digital Medicine}
+}
+```
+
+# Acknowledgments
+
+This work was partially supported by the Defense Advanced Research Projects Agency (DARPA) under cooperative agreement #N660012324016. The content does not necessarily reflect the position or policy of the Government, and no official endorsement should be inferred.
 
 # Contact
 
-Pedram Rajaii
-University of Houston
-Department of Biomedical Engineering
+Pedram Rajaei · Department of Biomedical Engineering, University of Houston · prajaei@cougarnet.uh.edu
